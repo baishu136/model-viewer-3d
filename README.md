@@ -127,7 +127,10 @@ release/                 # 本地打包产物（不提交到 Git）
 
 如果您觉得这个项目对您有所帮助，欢迎赞助支持作者！您的支持是项目持续维护与带来更多新特性的最大动力。
 
-| 微信支付 (WeChat Pay) | 支付宝 (Alipay) |
-| :---: | :---: |
-| <img src="resources/sponsor_wechat.jpg" width="260" alt="微信支付" /> | <img src="resources/sponsor_alipay.jpg" width="260" alt="支付宝" /> |
+- **爱发电**：[https://afdian.com/a/BaiShu123987](https://afdian.com/a/BaiShu123987)
+- **赞赏码**（扫码赞赏）：
+
+<p align="center">
+  <img src="resources/sponsor_reward.png" width="260" alt="赞赏码" />
+</p>
 
